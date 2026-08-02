@@ -21,7 +21,7 @@ at no cost. Try before you decide.
 
 ## How It Works
 
-1. Contact us to discuss your needs
+1. Contact us to discuss your needs (https://m.tb.cn/h.8VIqaPS?tk=gbqHgx7LqUb)
 2. Try the free version and see the results
 3. Customize the export scope (chats, time range, content types)
 4. Receive your data locally — ready immediately
